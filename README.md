@@ -13,13 +13,21 @@
 <a href="https://github.com/AbdoTechno/dekka-open-source/releases/latest"><img src="https://img.shields.io/badge/Download-Dekka_APK-00D9FF?style=for-the-badge&logo=android&logoColor=black" alt="Download the Dekka APK"></a>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
 ## Featured: <a href="https://github.com/AbdoTechno/dekka-open-source">Dekka · دكّة</a>
 
 A football app for a local 5 and 7-a-side ground: players book a pitch, open a match and chat live, and the staff run it from an admin panel in the same app.
 
 `Flutter` `Clean Architecture` `Cubit` `WebSocket` `Offline cache` `Arabic / English` `Light / Dark`
+
+<p align="center"><img src="assets/dekka.gif" width="260" alt="Dekka: home, pitch details, picking a time and confirming the booking"></p>
+
+<details>
+<summary>More screens</summary>
 
 <table>
 <tr>
@@ -30,9 +38,30 @@ A football app for a local 5 and 7-a-side ground: players book a pitch, open a m
 </tr>
 </table>
 
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
+
 ## More projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AbdoTechno/celevo">Celevo</a></h3>
+<p align="center"><img src="assets/celevo.gif" width="260" alt="Celevo: browsing screen and movie chat"></p>
+<p>Cinema and celebrity discovery, with filmography and saved favorites.</p>
+<p><code>Flutter</code> <code>Cubit</code> <code>REST API</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AbdoTechno/news_app">News App</a></h3>
+<p align="center"><img src="assets/news.gif" width="260" alt="News App: splash, home, bookmarks and profile"></p>
+<p>News reader with trending stories and categories, search, bookmarks and light/dark themes.</p>
+<p><code>Provider</code> <code>Hive</code> <code>REST API</code></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AbdoTechno/vera">VERA</a></h3>
@@ -47,42 +76,55 @@ A football app for a local 5 and 7-a-side ground: players book a pitch, open a m
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/AbdoTechno/celevo">Celevo</a></h3>
-<p>Cinema and celebrity discovery, with filmography and saved favorites.</p>
-<p><code>Flutter</code> <code>Cubit</code> <code>REST API</code></p>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/AbdoTechno/cat_app">Cat App</a></h3>
 <p>Cat facts and breeds with search, themes and cached-data fallback.</p>
 <p><code>Cubit</code> <code>Dio</code> <code>Hive</code></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AbdoTechno/tasky-app">Tasky</a></h3>
 <p>Local task manager with priorities and an optional Gemini voice assistant.</p>
 <p><code>Provider</code> <code>Hive</code> <code>Gemini</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AbdoTechno/news_app">News App</a></h3>
-<p>News reader with trending stories and categories, search, bookmarks and light/dark themes.</p>
-<p><code>Provider</code> <code>Hive</code> <code>REST API</code></p>
 </td>
 </tr>
 </table>
 
 **Private builds:** Raawy (Arabic-first museum companion prototype, independent concept) and Roh (Quran and Azkar reading companion).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
+
+## How I build
+
+<p align="center">
+<img src="https://img.shields.io/badge/Clean_Architecture-0D1117?style=for-the-badge&logo=flutter&logoColor=00D9FF" alt="Clean Architecture">
+<img src="https://img.shields.io/badge/Cubit-0D1117?style=for-the-badge&logo=dart&logoColor=00D9FF" alt="Cubit">
+<img src="https://img.shields.io/badge/Dio-0D1117?style=for-the-badge&logo=dart&logoColor=00D9FF" alt="Dio">
+<img src="https://img.shields.io/badge/Hive-0D1117?style=for-the-badge&logo=databricks&logoColor=00D9FF" alt="Hive">
+<img src="https://img.shields.io/badge/WebSocket-0D1117?style=for-the-badge&logo=socketdotio&logoColor=00D9FF" alt="WebSocket">
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00D9FF" alt="Git">
+</p>
+
 ## Toolbox
 
 <p align="center"><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,git&theme=dark" alt="Flutter, Dart, Android Studio and Git"></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,tensorflow,opencv&theme=dark" alt="Python, FastAPI, TensorFlow and OpenCV"></p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
+
 ## GitHub activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="GitHub stats: contributions, repositories and followers">
+</picture>
+
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AbdoTechno&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" width="49%" alt="GitHub stats">
-<img src="https://streak-stats.demolab.com/?user=AbdoTechno&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideNums=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&dates=9FB0C0" width="49%" alt="Contribution streak">
+<img src="https://streak-stats.demolab.com/?user=AbdoTechno&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideNums=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&dates=9FB0C0" width="70%" alt="Contribution streak">
 </p>
 <p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdoTechno&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Recent contribution activity"></p>
 

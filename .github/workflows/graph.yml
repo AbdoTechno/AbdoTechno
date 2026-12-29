@@ -5,7 +5,7 @@ on:
     - cron: "17 5 * * *" # every day, UTC
   workflow_dispatch:
   push:
-    paths: [scripts/graph.py, scripts/graph.json, .github/workflows/graph.yml]
+    paths: [scripts/graph.py, scripts/graph.json, scripts/stats.py, .github/workflows/graph.yml]
 
 permissions:
   contents: write
@@ -20,9 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: python3 scripts/graph.py
+      - run: python3 scripts/stats.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Commit if the graph changed
         run: |
-          git add assets/graph-dark.svg assets/graph-light.svg
+          git add assets/graph-*.svg assets/stats-*.svg
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
