@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>.u{animation:u .8s ease-out both}.d{animation-delay:.35s}.l{stroke-dasharray:360;animation:l 1.4s .6s ease-out both}.b{animation:b 5s ease-in-out infinite alternate}
+@keyframes u{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes l{from{stroke-dashoffset:360}to{stroke-dashoffset:0}}
+@keyframes b{from{transform:translateX(0)}to{transform:translateX(360px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<text class="u" x="400" y="70" text-anchor="middle" font-size="54" font-weight="800" fill="#FFFFFF">Abdo<tspan fill="#00D9FF">Techno</tspan></text>
+<text class="u d" x="400" y="108" text-anchor="middle" font-size="19" fill="#9FB0C0">Flutter Developer  ·  AI background  ·  Egypt</text>
+<path class="l" d="M220 140H580" stroke="#00D9FF" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle class="b" cx="220" cy="140" r="7" fill="#00D9FF"/></svg>
