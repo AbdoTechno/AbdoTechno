@@ -1,5 +1,7 @@
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header&animation=twinkling" width="100%" alt="Gradient wave"></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=flutter&theme=light" width="80" alt="Flutter logo"></p>
+<p align="center">
+<img src="assets/me.gif" width="420" alt="AbdoTechno portrait forming from pixels, circled by GitHub, Flutter, Dart, Python and LinkedIn icons">
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
